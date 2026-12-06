@@ -1,0 +1,239 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --hijau-tua: #2c4c3b;
+    --hijau-muda: #4f772d;
+    --hijau-terang: #90a955;
+    --coklat: #8b5a2b;
+    --putih: #ffffff;
+    --abu-abu: #f9f9f9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f7f0; 
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: var(--hijau-tua);
+    color: var(--putih);
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--hijau-muda);
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.utama {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+@media (min-width: 768px) {
+    .utama {
+        grid-template-columns: 1.2fr 1fr; 
+    }
+}
+
+.judul-section {
+    color: var(--hijau-tua);
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-bottom: 3px solid var(--hijau-terang);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.grid-tenda {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.kartu-tenda {
+    background: var(--putih);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-left: 6px solid var(--hijau-muda);
+    transition: transform 0.3s;
+}
+
+.kartu-tenda:hover {
+    transform: translateY(-5px);
+}
+
+.gambar-tenda {
+    font-size: 50px;
+    padding-right: 15px;
+}
+
+.info-tenda h3 {
+    color: var(--hijau-tua);
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.deskripsi {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.harga {
+    font-weight: 600;
+    color: var(--coklat);
+    font-size: 16px;
+}
+
+.harga span {
+    font-size: 12px;
+    color: #888;
+    font-weight: 400;
+}
+
+.form-section {
+    background: var(--putih);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.grup-input {
+    margin-bottom: 20px;
+}
+
+.grup-input label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--hijau-tua);
+    margin-bottom: 8px;
+}
+
+.grup-input input, .grup-input select {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.grup-input input:focus, .grup-input select:focus {
+    border-color: var(--hijau-muda);
+}
+
+.tombol-pesan {
+    width: 100%;
+    background-color: var(--hijau-muda);
+    color: var(--putih);
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tombol-pesan:hover {
+    background-color: var(--hijau-tua);
+}
+
+/* --- Desain Kotak Ringkasan --- */
+.sembunyi {
+    display: none !important;
+}
+
+.ringkasan-pesanan {
+    margin-top: 30px;
+    background-color: var(--abu-abu);
+    border: 2px dashed var(--hijau-terang);
+    border-radius: 10px;
+    padding: 20px;
+    animation: muncul 0.5s ease-in-out;
+}
+
+.ringkasan-pesanan h3 {
+    text-align: center;
+    color: var(--hijau-tua);
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.isi-ringkasan p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.isi-ringkasan hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+.total-harga {
+    font-size: 18px !important;
+    color: var(--coklat);
+}
+
+.tombol-konfirmasi {
+    width: 100%;
+    background-color: var(--coklat);
+    color: var(--putih);
+    border: none;
+    padding: 12px;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tombol-konfirmasi:hover {
+    background-color: #6e4620;
+}
+
+/* --- Desain Bagian Bawah (Footer) --- */
+.footer {
+    background-color: var(--hijau-tua);
+    color: var(--putih);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px; /* Biar ada jarak dari form */
+    font-size: 14px;
+}
+
+.footer p {
+    opacity: 0.8; /* Bikin warnanya agak redup dikit biar elegan */
+}
+
+/* Animasi pas struknya muncul */
+@keyframes muncul {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

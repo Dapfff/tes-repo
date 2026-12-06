@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewa Tenda Alam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Bagian Atas / Header -->
+    <header class="header">
+        <div class="container">
+            <h1>🏕️ CampD Rent</h1>
+            <p>Sewa tenda gampang, kemping makin tenang!</p>
+        </div>
+    </header>
+
+    <main class="container utama">
+        <!-- Sebelah Kiri: Daftar Tenda -->
+        <section class="daftar-tenda">
+            <h2 class="judul-section">Pilihan Tenda</h2>
+            <div class="grid-tenda">
+                <div class="kartu-tenda">
+                    <div class="gambar-tenda">⛺</div>
+                    <div class="info-tenda">
+                        <h3>Tenda Dome (2 Orang)</h3>
+                        <p class="deskripsi">Cocok buat berdua, ringan dan gampang dipasang.</p>
+                        <p class="harga">Rp 50.000 <span>/ hari</span></p>
+                    </div>
+                </div>
+                <div class="kartu-tenda">
+                    <div class="gambar-tenda">⛺</div>
+                    <div class="info-tenda">
+                        <h3>Tenda Keluarga (4-6 Orang)</h3>
+                        <p class="deskripsi">Lebih luas, pas buat kemping bareng kawan-kawan.</p>
+                        <p class="harga">Rp 80.000 <span>/ hari</span></p>
+                    </div>
+                </div>
+                <div class="kartu-tenda">
+                    <div class="gambar-tenda">⛺</div>
+                    <div class="info-tenda">
+                        <h3>Glamping Premium (10 Orang)</h3>
+                        <p class="deskripsi">Sangat luas, cocok buat kemping bareng rombongan.</p>
+                        <p class="harga">Rp 120.000 <span>/ hari</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sebelah Kanan: Form & Ringkasan -->
+        <section class="form-section">
+            <h2 class="judul-section">Formulir Pesan</h2>
+            <form id="formPesan" class="form-sewa">
+                <div class="grup-input">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Tulis namamu..." required>
+                </div>
+                
+                <div class="grup-input">
+                    <label for="tenda">Pilih Tenda</label>
+                    <select id="tenda" required>
+                        <option value="" disabled selected>-- Pilih jenis tenda --</option>
+                        <option value="50000">Tenda Dome (Rp 50.000/hari)</option>
+                        <option value="80000">Tenda Keluarga (Rp 80.000/hari)</option>
+                        <option value="120000">Glamping Premium (Rp 120.000/hari)</option>
+                    </select>
+                </div>
+
+                <div class="grup-input">
+                    <label for="tanggal">Tanggal Mulai Sewa</label>
+                    <input type="date" id="tanggal" required>
+                </div>  
+
+                <div class="grup-input">
+                    <label for="hari">Lama Sewa (Hari)</label>
+                    <input type="number" id="hari" min="1" placeholder="Berapa hari?" required>
+                </div>
+
+                <button type="submit" class="tombol-pesan">Cek Ringkasan Pesanan</button>
+            </form>
+            
+            <!-- Kotak Ringkasan Pesanan (Awalnya disembunyikan) -->
+            <div id="kotakRingkasan" class="ringkasan-pesanan sembunyi">
+                <h3>🧾 Ringkasan Pesanan Kamu</h3>
+                <div class="isi-ringkasan">
+                    <p><strong>Nama:</strong> <span id="hasilNama">-</span></p>
+                    <p><strong>Jenis Tenda:</strong> <span id="hasilTenda">-</span></p>>
+                    <p><strong>Tanggal Sewa:</strong> <span id="hasilTanggal">-</span></p>
+                    <p><strong>Lama Sewa:</strong> <span id="hasilHari">-</span> Hari</p>
+                    <hr>
+                    <p class="total-harga"><strong>Total Bayar:</strong> <span id="hasilTotal">-</span></p>
+                </div>
+                <button id="tombolKonfirmasi" class="tombol-konfirmasi">Konfirmasi & Sewa</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 CampD Rent. kontak +62 88213952863. 🌲</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
